@@ -1,4 +1,4 @@
-/* ==================== ШАПКА САЙТА ==================== */
+/* Шапка сайта */
 
 .header {
   display: grid;
@@ -28,7 +28,7 @@
 
 .header__logo {
   display: block;
-  width: 148px;
+  width: 134px;
 }
 
 .header__logo-image {
@@ -44,7 +44,7 @@
   max-width: 240px;
   font-size: 18px;
   font-style: normal;
-  line-height: 1.333333;
+  line-height: 1.35;
 }
 
 .address a {
@@ -55,8 +55,7 @@
   justify-self: end;
 }
 
-
-/* ==================== ОБЛОЖКА ==================== */
+/* Обложка */
 
 .cover {
   position: relative;
@@ -69,8 +68,6 @@
   color: #fff;
 }
 
-/* Общий оверлей для обложки и карточек */
-
 .overlay {
   position: absolute;
   inset: 0;
@@ -78,11 +75,12 @@
   background-color: rgb(0 0 0 / 60%);
 }
 
-/* Главный заголовок */
-
 .cover__title {
   position: relative;
   z-index: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
   font-size: 100px;
   font-weight: 700;
   line-height: 1.15;
@@ -92,7 +90,6 @@
 
 .aligned-text {
   display: block;
-  margin-bottom: 20px;
 }
 
 .aligned-text_left {
@@ -101,15 +98,13 @@
 
 .aligned-text_center {
   text-align: center;
+  padding-left: 30px;
 }
 
 .aligned-text_right {
   margin-right: -30px;
-  margin-bottom: 0;
   text-align: right;
 }
-
-/* Описание аукциона */
 
 .cover__description {
   position: relative;
@@ -123,12 +118,10 @@
 .cover__description-text {
   font-size: 22px;
   font-weight: 400;
-  line-height: 1.272727;
+  line-height: 1.27;
   word-spacing: 18px;
   text-transform: uppercase;
 }
-
-/* Кнопка */
 
 .bet-button {
   padding: 12px 31px;
@@ -141,8 +134,7 @@
   cursor: pointer;
 }
 
-
-/* ==================== ЛОТЫ ==================== */
+/* Лоты */
 
 .lots {
   margin: 180px 24px 0;
@@ -155,8 +147,6 @@
   font-weight: 700;
   text-transform: uppercase;
 }
-
-/* Список карточек */
 
 .lots__card-list {
   display: flex;
@@ -177,8 +167,6 @@
   text-decoration: none;
 }
 
-/* Общие стили карточек */
-
 .card {
   position: relative;
   display: flex;
@@ -193,8 +181,6 @@
   color: #fff;
 }
 
-/* Фоновые изображения карточек */
-
 .card_type_film {
   background-image: url("../images/card-lot-01.jpg");
 }
@@ -207,8 +193,6 @@
   background-image: url("../images/card-lot-03.jpg");
 }
 
-/* Заголовки карточек */
-
 .card__title {
   position: relative;
   z-index: 1;
@@ -220,8 +204,6 @@
   text-transform: uppercase;
 }
 
-/* Описание карточек */
-
 .card__text {
   position: relative;
   z-index: 1;
@@ -229,8 +211,6 @@
   font-weight: 400;
   line-height: 1.2;
 }
-
-/* Ссылка под карточками */
 
 .lots__look-more-link {
   display: inline-block;
@@ -240,8 +220,7 @@
   text-underline-offset: 4px;
 }
 
-
-/* ==================== ОБ АУКЦИОНЕ ==================== */
+/* Об аукционе */
 
 .about {
   display: grid;
@@ -249,8 +228,6 @@
   gap: 25px;
   margin: 120px 24px 0;
 }
-
-/* Круглый контейнер логотипа */
 
 .about__logo {
   display: flex;
@@ -267,8 +244,6 @@
   width: 148px;
 }
 
-/* Заголовок секции */
-
 .about__title {
   margin-top: 136px;
   margin-bottom: 100px;
@@ -276,8 +251,6 @@
   font-weight: 700;
   text-transform: uppercase;
 }
-
-/* Текст об аукционе */
 
 .about__text {
   display: flex;
@@ -288,8 +261,7 @@
   line-height: 1.2;
 }
 
-
-/* ==================== ПОДВАЛ САЙТА ==================== */
+/* Подвал сайта */
 
 .footer {
   display: grid;
@@ -298,8 +270,6 @@
   margin-top: 180px;
   padding: 0 50px 82px;
 }
-
-/* Меню подвала */
 
 .footer__menu-list {
   font-size: 18px;
@@ -314,8 +284,6 @@
 .footer__menu-link_active {
   text-decoration: none;
 }
-
-/* Социальные сети */
 
 .footer__social-list {
   display: flex;
